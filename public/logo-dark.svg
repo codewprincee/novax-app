@@ -1,0 +1,66 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Bright gradient for dark backgrounds -->
+    <linearGradient id="novaGradientDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+
+    <!-- Glow for dark mode -->
+    <radialGradient id="novaGlowDark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.5"/>
+      <stop offset="70%" stop-color="#A78BFA" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Pink accent -->
+    <linearGradient id="accentGradientDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F9A8D4"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+
+    <filter id="glowDark" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer glow circle -->
+  <circle cx="100" cy="100" r="90" fill="url(#novaGlowDark)"/>
+
+  <!-- Nova burst rays -->
+  <g filter="url(#glowDark)" opacity="0.95">
+    <path d="M100 12 L104 48 L100 55 L96 48 Z" fill="url(#novaGradientDark)"/>
+    <path d="M100 188 L104 152 L100 145 L96 152 Z" fill="url(#novaGradientDark)"/>
+    <path d="M12 100 L48 96 L55 100 L48 104 Z" fill="url(#novaGradientDark)"/>
+    <path d="M188 100 L152 96 L145 100 L152 104 Z" fill="url(#novaGradientDark)"/>
+
+    <path d="M37 37 L58 56 L62 62 L56 58 Z" fill="url(#novaGradientDark)"/>
+    <path d="M163 163 L142 144 L138 138 L144 142 Z" fill="url(#novaGradientDark)"/>
+    <path d="M163 37 L144 56 L138 62 L142 58 Z" fill="url(#novaGradientDark)"/>
+    <path d="M37 163 L56 144 L62 138 L58 142 Z" fill="url(#novaGradientDark)"/>
+  </g>
+
+  <!-- Central X - Bold -->
+  <g filter="url(#glowDark)">
+    <path d="M62 62 L88 88 L62 114 L74 126 L100 100 L126 126 L138 114 L112 88 L138 62 L126 50 L100 76 L74 50 Z"
+          fill="url(#novaGradientDark)"
+          stroke="url(#accentGradientDark)"
+          stroke-width="2.5"/>
+  </g>
+
+  <!-- Sparkle accents -->
+  <g fill="url(#accentGradientDark)">
+    <circle cx="42" cy="72" r="4"/>
+    <circle cx="158" cy="128" r="4"/>
+    <circle cx="72" cy="158" r="3"/>
+    <circle cx="132" cy="42" r="3"/>
+  </g>
+
+  <!-- Inner ring -->
+  <circle cx="100" cy="100" r="58" fill="none" stroke="url(#novaGradientDark)" stroke-width="1.5" opacity="0.4"/>
+</svg>

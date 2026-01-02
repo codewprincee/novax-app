@@ -1,0 +1,85 @@
+<svg width="280" height="80" viewBox="0 0 280 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Main gradient -->
+    <linearGradient id="novaGradientFull" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+
+    <!-- Accent gradient for X -->
+    <linearGradient id="accentGradientFull" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+
+    <!-- Glow -->
+    <radialGradient id="novaGlowFull" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="glowFull" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Icon Section -->
+  <g transform="translate(5, 5)">
+    <!-- Background glow -->
+    <circle cx="35" cy="35" r="32" fill="url(#novaGlowFull)"/>
+
+    <!-- Nova burst rays -->
+    <g filter="url(#glowFull)" opacity="0.85">
+      <path d="M35 5 L36.5 18 L35 20 L33.5 18 Z" fill="url(#novaGradientFull)"/>
+      <path d="M35 65 L36.5 52 L35 50 L33.5 52 Z" fill="url(#novaGradientFull)"/>
+      <path d="M5 35 L18 33.5 L20 35 L18 36.5 Z" fill="url(#novaGradientFull)"/>
+      <path d="M65 35 L52 33.5 L50 35 L52 36.5 Z" fill="url(#novaGradientFull)"/>
+      <path d="M14 14 L24 22 L25 25 L22 24 Z" fill="url(#novaGradientFull)"/>
+      <path d="M56 56 L46 48 L45 45 L48 46 Z" fill="url(#novaGradientFull)"/>
+      <path d="M56 14 L48 22 L45 25 L46 24 Z" fill="url(#novaGradientFull)"/>
+      <path d="M14 56 L22 48 L25 45 L24 46 Z" fill="url(#novaGradientFull)"/>
+    </g>
+
+    <!-- Central X -->
+    <g filter="url(#glowFull)">
+      <path d="M22 22 L32 32 L22 42 L27 47 L35 37 L43 47 L48 42 L38 32 L48 22 L43 17 L35 27 L27 17 Z"
+            fill="url(#novaGradientFull)"/>
+    </g>
+
+    <!-- Accent dots -->
+    <circle cx="18" cy="28" r="1.5" fill="url(#accentGradientFull)" opacity="0.7"/>
+    <circle cx="52" cy="42" r="1.5" fill="url(#accentGradientFull)" opacity="0.7"/>
+  </g>
+
+  <!-- Text: NovaX -->
+  <g filter="url(#glowFull)">
+    <!-- N -->
+    <path d="M95 20 L95 60 L103 60 L103 35 L123 60 L131 60 L131 20 L123 20 L123 45 L103 20 Z"
+          fill="url(#novaGradientFull)"/>
+
+    <!-- o -->
+    <path d="M145 32 C145 25 151 20 160 20 C169 20 175 25 175 32 L175 48 C175 55 169 60 160 60 C151 60 145 55 145 48 Z
+             M153 32 L153 48 C153 51 156 53 160 53 C164 53 167 51 167 48 L167 32 C167 29 164 27 160 27 C156 27 153 29 153 32 Z"
+          fill="url(#novaGradientFull)"
+          fill-rule="evenodd"/>
+
+    <!-- v -->
+    <path d="M183 20 L195 50 L207 20 L216 20 L200 60 L190 60 L174 20 Z"
+          fill="url(#novaGradientFull)"/>
+
+    <!-- a -->
+    <path d="M220 32 C220 25 226 20 235 20 C244 20 250 25 250 32 L250 60 L242 60 L242 55 C240 58 237 60 233 60 C226 60 220 56 220 50 C220 44 226 40 234 40 L242 40 L242 32 C242 29 239 27 235 27 C231 27 228 29 228 32 Z
+             M228 50 C228 52 231 53 234 53 C238 53 242 51 242 48 L242 46 L234 46 C230 46 228 48 228 50 Z"
+          fill="url(#novaGradientFull)"
+          fill-rule="evenodd"/>
+
+    <!-- X - Special emphasis -->
+    <path d="M258 20 L270 38 L282 20 L292 20 L276 44 L292 60 L282 60 L270 46 L258 60 L248 60 L264 44 L248 20 Z"
+          fill="url(#accentGradientFull)"/>
+  </g>
+</svg>
